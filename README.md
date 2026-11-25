@@ -1,0 +1,39 @@
+# Modelado de nicho ecológico de *Aedes aegypti* en la ciudad de Córdoba
+
+Taller del curso **Aplicaciones avanzadas de datos satelitales abiertos**
+(Proyecto ASI-IILA de Space Education y Capacity Building · CONAE / UNC · Córdoba, 2026).
+
+En este taller modelamos y mapeamos la aptitud ambiental para *Ae. aegypti* en la ciudad
+de Córdoba con Maxent ([SDMtune](https://consbiol-unibern.github.io/SDMtune/)) en R.
+Usamos índices espectrales de Sentinel-2, temperatura de superficie de
+Landsat 8 y sitios donde se encontraron larvas del mosquito.
+
+## Cómo abrir el notebook
+
+| Español | English |
+|---|---|
+| [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/veroandreo/iila-2026/blob/main/taller_enm_aedes_cordoba.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/veroandreo/iila-2026/blob/main/taller_enm_aedes_cordoba_en.ipynb) |
+
+O bien, en [Google Colab](https://colab.research.google.com/): `Archivo` → `Abrir notebook`
+→ pestaña **GitHub** → pegar la URL de este repositorio → elegir
+`taller_enm_aedes_cordoba.ipynb` (o `taller_enm_aedes_cordoba_en.ipynb`, en inglés).
+
+Para guardar tus cambios: `Archivo` → `Guardar una copia en Drive`.
+
+## Contenido
+
+| Archivo | Descripción |
+|---|---|
+| `taller_enm_aedes_cordoba.ipynb` | Notebook del taller (Python + R vía `%%R`) |
+| `taller_enm_aedes_cordoba_en.ipynb` | El mismo notebook, en inglés |
+| `gee/gee_export_cordoba.js` | Script de Google Earth Engine que genera los predictores (Sentinel-2 y Landsat LST) |
+| `gee/gee_export_cordoba_en.js` | El mismo script, en inglés |
+| `dev/build_notebook.py` | Genera el notebook a partir de sus celdas (`python dev/build_notebook.py`) |
+| `dev/build_notebook_en.py` | Genera el notebook en inglés (`python dev/build_notebook_en.py`) |
+
+Los datos (rásters de Sentinel-2 y Landsat, y sitios con larvas en `aedes_cordoba.gpkg`) se
+copian a la carpeta `MyDrive/IILA_taller_enm` de tu Google Drive desde el mismo notebook.
+
+## Licencia
+
+© 2026 Verónica Andreo, licenciado bajo [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/).
