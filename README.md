@@ -28,8 +28,6 @@ Para guardar tus cambios: `Archivo` → `Guardar una copia en Drive`.
 | `taller_enm_aedes_cordoba_en.ipynb` | El mismo notebook, en inglés |
 | `gee/gee_export_cordoba.js` | Script de Google Earth Engine que genera los predictores (Sentinel-2 y Landsat LST) |
 | `gee/gee_export_cordoba_en.js` | El mismo script, en inglés |
-| `dev/build_notebook.py` | Genera el notebook a partir de sus celdas (`python dev/build_notebook.py`) |
-| `dev/build_notebook_en.py` | Genera el notebook en inglés (`python dev/build_notebook_en.py`) |
 
 Los datos (rásters de Sentinel-2 y Landsat, y sitios con larvas en `aedes_cordoba.gpkg`) se
 copian a la carpeta `MyDrive/IILA_taller_enm` de tu Google Drive desde el mismo notebook.
