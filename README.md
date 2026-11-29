@@ -48,4 +48,10 @@ copian a la carpeta `MyDrive/IILA_taller_enm` de tu Google Drive desde el mismo 
 
 ## Licencia
 
-© 2026 Verónica Andreo, licenciado bajo [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/).
+© 2026 Verónica Andreo, licenciado bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+(texto completo en [`LICENSE`](LICENSE)).
+Podés copiar, adaptar y redistribuir este material citando la fuente; si lo modificás,
+tenés que compartir tu versión con la misma licencia.
+
+**Excepción:** la imagen de portada (`img/portada.jpg`) es de la IILA (Proyecto ASI-IILA
+de Space Education y Capacity Building) y no está incluida en esta licencia.
