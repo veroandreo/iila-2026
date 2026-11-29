@@ -1,3 +1,5 @@
+![Curso de formación en Córdoba, Argentina: Aplicaciones avanzadas de datos satelitales abiertos. Proyecto ASI-IILA de Space Education y Capacity Building, 24 de noviembre al 2 de diciembre de 2026](img/portada.jpg)
+
 # Modelado de nicho ecológico de *Aedes aegypti* en la ciudad de Córdoba
 
 Taller del curso **Aplicaciones avanzadas de datos satelitales abiertos**
