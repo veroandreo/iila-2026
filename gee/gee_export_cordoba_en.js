@@ -1,5 +1,7 @@
 /**************************************************************************
- * ENM workshop - Aedes aegypti in the city of Córdoba
+ * Workshop: Ecological Niche Modeling to predict the spatial distribution
+ *           of disease vectors
+ * Case study: Aedes aegypti in the city of Córdoba
  * Preparing satellite predictors in Google Earth Engine
  *
  * For each season, exports two GeoTIFFs (COG) to Google Drive, all on the

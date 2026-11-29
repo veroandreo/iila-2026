@@ -1,5 +1,7 @@
 /**************************************************************************
- * Taller ENM - Aedes aegypti en la ciudad de Córdoba
+ * Taller: Modelado de nicho ecológico para predecir la distribución espacial
+ *         de vectores de enfermedades
+ * Caso de estudio: Aedes aegypti en la ciudad de Córdoba
  * Preparación de predictores satelitales en Google Earth Engine
  *
  * Para cada temporada exporta dos GeoTIFF (COG) a Google Drive, todos en la

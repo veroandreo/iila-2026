@@ -1,6 +1,8 @@
 ![Curso de formación en Córdoba, Argentina: Aplicaciones avanzadas de datos satelitales abiertos. Proyecto ASI-IILA de Space Education y Capacity Building, 24 de noviembre al 2 de diciembre de 2026](img/portada.jpg)
 
-# Modelado de nicho ecológico de *Aedes aegypti* en la ciudad de Córdoba
+# Modelado de nicho ecológico para predecir la distribución espacial de vectores de enfermedades
+
+### Caso de estudio: *Aedes aegypti* en la ciudad de Córdoba
 
 Taller del curso **Aplicaciones avanzadas de datos satelitales abiertos**
 (Proyecto ASI-IILA de Space Education y Capacity Building · CONAE / UNC · Córdoba, 2026).
@@ -33,6 +35,16 @@ Para guardar tus cambios: `Archivo` → `Guardar una copia en Drive`.
 
 Los datos (rásters de Sentinel-2 y Landsat, y sitios con larvas en `aedes_cordoba.gpkg`) se
 copian a la carpeta `MyDrive/IILA_taller_enm` de tu Google Drive desde el mismo notebook.
+
+## Contacto
+
+**Verónica Andreo**
+
+- Afiliación: CONICET · Instituto Gulich (CONAE/UNC), Córdoba, Argentina
+- Mail: [veronica.andreo@ig.edu.ar](mailto:veronica.andreo@ig.edu.ar)
+- ORCID: [0000-0002-4633-2161](https://orcid.org/0000-0002-4633-2161)
+- Sitio web: [veroandreo.github.io](https://veroandreo.github.io/) · otros cursos en
+  [veroandreo.github.io/courses](https://veroandreo.github.io/courses/)
 
 ## Licencia
 
